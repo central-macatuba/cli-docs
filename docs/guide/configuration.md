@@ -38,3 +38,7 @@ cm --profile production config list
 ```
 
 O exemplo usa `config list` porque ele lê o perfil selecionado (`config path` só mostra o caminho do arquivo compartilhado). Perfis são criados ao gravar valores com `cm --profile <nome> config set <chave> <valor>`. Consulte `cm config --help` e a ajuda da versão instalada antes de automatizar alterações.
+
+## Depuração e ambiente
+
+Desde a 0.1.6, `--debug` (alias de `--verbose`) ou `CM_DEBUG=1` (alias de `CM_VERBOSE=1`) liga logs `[cm:debug]` sanitizados em stderr — sem query, corpo ou credenciais, e sem contaminar stdout/`--json`. Depuração não é ambiente: a CLI não lê `CM_ENV`. Para apontar para um ambiente de desenvolvimento, crie um perfil nomeado próprio (por exemplo, `--profile dev`) com `api.baseUrl`/`id.issuer` explícitos; `cm doctor` mostra o perfil ativo e os endpoints efetivos.

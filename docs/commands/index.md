@@ -37,6 +37,7 @@ A CLI usa ações conforme o domínio, incluindo `status`, `list`, `get`, `searc
 - `--json`: solicita saída estruturada quando suportado.
 - `--profile <nome>`: seleciona um perfil.
 - `--verbose`: amplia informações de diagnóstico.
+- `--debug`: alias de `--verbose` (desde a 0.1.6); `CM_DEBUG=1` é alias de `CM_VERBOSE=1`. Logs `[cm:debug]` sanitizados em stderr, sem query, corpo ou credenciais — stdout e `--json` ficam limpos. Depuração não é ambiente: não há `CM_ENV` na CLI; para desenvolvimento, use um perfil nomeado (`--profile dev`).
 - `--quiet`: reduz mensagens não essenciais.
 - `--no-color`: desativa cores.
 
