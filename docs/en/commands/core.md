@@ -18,7 +18,7 @@ cm doctor
 cm doctor --fix
 ```
 
-Diagnostics check the Node.js runtime, platform, and local configuration. `doctor --fix` creates the default configuration file only when it is missing; it does not overwrite or attempt to repair existing files.
+Diagnostics check the Node.js runtime, platform, and local configuration; since 0.1.6, they also report debug mode (`--debug`/`CM_DEBUG`), the active profile, and the effective endpoints (API and CM ID issuer). `doctor --fix` creates the default configuration file only when it is missing; it does not overwrite or attempt to repair existing files.
 
 ## Integration inventory
 

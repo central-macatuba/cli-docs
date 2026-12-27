@@ -18,7 +18,7 @@ cm doctor
 cm doctor --fix
 ```
 
-O diagnóstico verifica o runtime Node.js, a plataforma e a configuração local. `doctor --fix` cria o arquivo padrão de configuração somente quando ele ainda não existe; não sobrescreve nem tenta reparar arquivos existentes.
+O diagnóstico verifica o runtime Node.js, a plataforma e a configuração local; desde a 0.1.6, também reporta o modo de depuração (`--debug`/`CM_DEBUG`), o perfil ativo e os endpoints efetivos (API e issuer CM ID). `doctor --fix` cria o arquivo padrão de configuração somente quando ele ainda não existe; não sobrescreve nem tenta reparar arquivos existentes.
 
 ## Inventário de integrações
 

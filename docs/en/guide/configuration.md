@@ -38,3 +38,7 @@ cm --profile production config list
 ```
 
 The example uses `config list` because it reads the selected profile (`config path` only prints the shared file path). Profiles are created by writing values with `cm --profile <name> config set <key> <value>`. Check `cm config --help` and the installed version's help before automating configuration changes.
+
+## Debug and environment
+
+Since 0.1.6, `--debug` (alias of `--verbose`) or `CM_DEBUG=1` (alias of `CM_VERBOSE=1`) enables sanitized `[cm:debug]` logs on stderr — with no query, body, or credentials, and without contaminating stdout/`--json`. Debug is not an environment: the CLI does not read `CM_ENV`. To target a development environment, create your own named profile (for example, `--profile dev`) with explicit `api.baseUrl`/`id.issuer`; `cm doctor` shows the active profile and effective endpoints.

@@ -37,6 +37,7 @@ The CLI uses domain-specific actions such as `status`, `list`, `get`, `search`, 
 - `--json`: request structured output where supported.
 - `--profile <name>`: select a profile.
 - `--verbose`: enable detailed diagnostics.
+- `--debug`: alias of `--verbose` (since 0.1.6); `CM_DEBUG=1` is an alias of `CM_VERBOSE=1`. Sanitized `[cm:debug]` logs on stderr, with no query, body, or credentials — stdout and `--json` stay clean. Debug is not an environment: there is no `CM_ENV` in the CLI; for development, use a named profile (`--profile dev`).
 - `--quiet`: reduce non-essential output.
 - `--no-color`: disable terminal colors.
 
