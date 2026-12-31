@@ -7,16 +7,16 @@ Esta página registra a evolução da CLI e identifica qual versão publicada es
 | Campo | Valor |
 | --- | --- |
 | Pacote | `@centralmacatuba/cli` |
-| Versão documentada | `0.1.6` |
-| Estado | Publicado no npm e no GitHub Packages (`latest: 0.1.6`) |
-| Publicação | `0.1.0` em 14/12/2026 às 15:36 BRT; `0.1.1` em 14/12/2026 às 16:32 BRT; `0.1.2` em 19/12/2026 às 15:18 BRT; `0.1.3` em 19/12/2026 às 22:44 BRT; `0.1.4` em 20/12/2026 às 10:58 BRT; `0.1.5` em 20/12/2026 às 19:54 BRT; `0.1.6` em 27/12/2026 às 11:24 BRT |
+| Versão documentada | `0.1.7` |
+| Estado | Publicado no npm e no GitHub Packages (`latest: 0.1.7`) |
+| Publicação | `0.1.0` em 14/12/2026 às 15:36 BRT; `0.1.1` em 14/12/2026 às 16:32 BRT; `0.1.2` em 19/12/2026 às 15:18 BRT; `0.1.3` em 19/12/2026 às 22:44 BRT; `0.1.4` em 20/12/2026 às 10:58 BRT; `0.1.5` em 20/12/2026 às 19:54 BRT; `0.1.6` em 27/12/2026 às 11:24 BRT; `0.1.7` em 31/12/2026 às 10:41 BRT |
 | Repositório | [centralmacatuba/cli](https://github.com/centralmacatuba/cli) |
 | Branch de referência | `principal` |
-| Commit de referência | `79178f5336fbe32931fb4da275fb001d9f652d70` |
+| Commit de referência | `068405037a47386192a682a3a171ca9dda2210e0` |
 
 ## Mudanças cobertas
 
-A implementação foi desenvolvida nas PRs #1–#4 e mergeada na `principal` do repositório da CLI; a `0.1.1` atualiza dependências de runtime (commander 15 e @inquirer/prompts 9) sobre a `0.1.0`, a `0.1.2` configura o cliente CM ID oficial, a `0.1.3` adiciona `--return blob|url` ao calendário, a `0.1.4` corrige a validação de ID Tokens do CM ID para ES256 a `0.1.5` migra a leitura de status para a SDK `@centralmacatuba/status` e a `0.1.6` adiciona o modo de depuração `--debug`/`CM_DEBUG` (abaixo).
+A implementação foi desenvolvida nas PRs #1–#4 e mergeada na `principal` do repositório da CLI; a `0.1.1` atualiza dependências de runtime (commander 15 e @inquirer/prompts 9) sobre a `0.1.0`, a `0.1.2` configura o cliente CM ID oficial, a `0.1.3` adiciona `--return blob|url` ao calendário, a `0.1.4` corrige a validação de ID Tokens do CM ID para ES256 a `0.1.5` migra a leitura de status para a SDK `@centralmacatuba/status` a `0.1.6` adiciona o modo de depuração `--debug`/`CM_DEBUG` e a `0.1.7` atualiza o SDK `@centralmacatuba/api` para 0.1.2 (contrato 1.2.0) com `--format 2d|3d|360` no mapa (abaixo).
 
 - [PR #1 — Fundação da CLI](https://github.com/centralmacatuba/cli/pull/1): executáveis, configuração, API pública, CM ID e cofre local.
 - [PR #2 — Grupos operacionais](https://github.com/centralmacatuba/cli/pull/2): status agregado, HOST, Mcraft, monitoramento, completion e atualização.
@@ -28,6 +28,8 @@ A implementação foi desenvolvida nas PRs #1–#4 e mergeada na `principal` do 
 - [PR #24 — Migração para `@centralmacatuba/status@0.1.0`](https://github.com/centralmacatuba/cli/pull/24): os comandos `status` e `monitor` passam a ler as fontes públicas pela SDK de status (pin exato `0.1.0`). A saída expõe `stateSince` (desde quando o serviço está no estado atual) e o estado `disabled` para monitores intencionalmente desligados, sem marcá-los como desatualizados; a idade do histórico do Upptime, sozinha, não transforma mais um serviço estável em `unknown`.
 
 - [PR #26 — Modo de depuração `--debug`/`CM_DEBUG`](https://github.com/centralmacatuba/cli/pull/26): `--debug` é alias de `--verbose` e `CM_DEBUG=1` é alias de `CM_VERBOSE=1`; os logs `[cm:debug]` vão sanitizados para **stderr** (stdout e `--json` limpos), sem query, corpo ou credenciais. O `doctor` passa a reportar modo de depuração, perfil ativo e endpoints efetivos. Depuração não é ambiente: não há `CM_ENV` na CLI — para desenvolvimento, use um perfil nomeado próprio.
+
+- [PR #28 — SDK `@centralmacatuba/api@0.1.2` e `--format` no mapa](https://github.com/centralmacatuba/cli/pull/28): o pin do SDK sobe para a versão exata `0.1.2` (contrato OpenAPI 1.2.0, catálogo sincronizado) e `cm api mapa verify --type mapas` passa a aceitar `--format 2d|3d|360`, com rejeição local de `--format` sem `--type mapas` e de valores fora do enum.
 
 ## Política de versionamento
 
