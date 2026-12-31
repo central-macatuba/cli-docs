@@ -2,7 +2,7 @@
 
 ## API
 
-> **SDK:** the `cm api` commands use the official [`@centralmacatuba/api`](https://www.npmjs.com/package/@centralmacatuba/api) package (0.1.1, pinned to the exact version), published on npm as a regular CLI dependency — installing the CLI alone is enough; you do not need to install the SDK separately.
+> **SDK:** the `cm api` commands use the official [`@centralmacatuba/api`](https://www.npmjs.com/package/@centralmacatuba/api) package (0.1.2, pinned to the exact version, OpenAPI contract 1.2.0), published on npm as a regular CLI dependency — installing the CLI alone is enough; you do not need to install the SDK separately.
 
 The CLI registers API commands from the operations exposed by its API adapter. Confirm the available commands with `cm api --help`.
 
@@ -47,6 +47,7 @@ Examples:
 ```sh
 cm api jornal search Macatuba
 cm api mapa search praça
+cm api mapa verify --type mapas --format 3d
 cm api informacoes search --param q=atendimento
 cm api servicos cursos search --param q=programação
 cm api calendario generate --year 2026 --format pdf
@@ -56,7 +57,7 @@ cm api sos list-alerts --notifications-granted
 
 > **SOS is not an emergency service:** `cm api sos list-alerts` only lists public alerts from the Central Macatuba SOS module; it does not receive emergency calls or dispatch responders. In an emergency in Brazil, call **190** (Police), **193** (Fire Department), or **192** (SAMU ambulance).
 
-Depending on the command, operations may accept `--param <key=value>` and `--output <file>`. Calendar generation also accepts `--year`, `--format`, and `--return blob|url`: the `blob` default saves the file (`pdf`/`png`); `--return url` returns the `{ano, formato, url}` JSON with the file's public R2 URL and is not accepted with `--format json`.
+Depending on the command, operations may accept `--param <key=value>` and `--output <file>`. Since 0.1.7, `cm api mapa verify --type mapas` accepts `--format 2d|3d|360` to filter maps by format (the `formato` parameter of contract 1.2.0); `--format` without `--type mapas` and values outside the enum are rejected locally. Calendar generation also accepts `--year`, `--format`, and `--return blob|url`: the `blob` default saves the file (`pdf`/`png`); `--return url` returns the `{ano, formato, url}` JSON with the file's public R2 URL and is not accepted with `--format json`.
 
 ## CM ID
 
