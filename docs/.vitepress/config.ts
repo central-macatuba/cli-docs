@@ -69,7 +69,7 @@ export default defineConfig({
         },
       },
     },
-    socialLinks: [{ icon: 'github', link: 'https://github.com/centralmacatuba/cli' }],
+    socialLinks: [{ icon: 'github', link: 'https://github.com/central-macatuba/cli' }],
     nav: ptNav,
     sidebar: {
       '/guide/': [
@@ -160,7 +160,7 @@ export default defineConfig({
       ],
     },
     editLink: {
-      pattern: 'https://github.com/centralmacatuba/cli-docs/edit/principal/docs/:path',
+      pattern: 'https://github.com/central-macatuba/cli-docs/edit/principal/docs/:path',
       text: 'Editar esta página no GitHub',
     },
     footer: {
@@ -186,7 +186,7 @@ export default defineConfig({
       themeConfig: {
         nav: enNav,
         editLink: {
-          pattern: 'https://github.com/centralmacatuba/cli-docs/edit/principal/docs/:path',
+          pattern: 'https://github.com/central-macatuba/cli-docs/edit/principal/docs/:path',
           text: 'Edit this page on GitHub',
         },
         footer: {
