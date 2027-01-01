@@ -13,4 +13,4 @@ The documented integrations are predominantly read-only. Any remote write operat
 Run `cm --help` and `cm <group> --help`. The installed binary's help is authoritative for that version.
 
 ## Where can I report an issue?
-Open an issue at https://github.com/centralmacatuba/cli/issues. Remove tokens, personal data, and sensitive information first.
+Open an issue at https://github.com/central-macatuba/cli/issues. Remove tokens, personal data, and sensitive information first.
