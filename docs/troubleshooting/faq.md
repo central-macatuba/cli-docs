@@ -13,4 +13,4 @@ As integrações documentadas são predominantemente de consulta. Qualquer opera
 Execute `cm --help` e `cm <grupo> --help`. A ajuda do binário instalado é a fonte definitiva para aquela versão.
 
 ## Onde reporto um problema?
-Abra um issue em https://github.com/centralmacatuba/cli/issues sem incluir tokens, dados pessoais ou informações sensíveis.
+Abra um issue em https://github.com/central-macatuba/cli/issues sem incluir tokens, dados pessoais ou informações sensíveis.
