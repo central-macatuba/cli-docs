@@ -2,7 +2,7 @@
 
 Documentação oficial, bilíngue (pt-BR e inglês), da **Central Macatuba - CLI** (`@centralmacatuba/cli`), construída com [VitePress](https://vitepress.dev/) e publicada via GitHub Pages em **https://cli.centralmacatuba.qzz.io**.
 
-- **CLI:** https://github.com/centralmacatuba/cli — pacote [`@centralmacatuba/cli`](https://www.npmjs.com/package/@centralmacatuba/cli) no npm (e espelho no GitHub Packages)
+- **CLI:** https://github.com/central-macatuba/cli — pacote [`@centralmacatuba/cli`](https://www.npmjs.com/package/@centralmacatuba/cli) no npm (e espelho no GitHub Packages)
 - **SDK:** [`@centralmacatuba/api`](https://www.npmjs.com/package/@centralmacatuba/api), dependência normal da CLI
 - **Versão documentada:** 0.1.7 (publicada em 31/12/2026; veja `docs/releases.md`)
 
