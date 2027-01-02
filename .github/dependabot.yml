@@ -8,6 +8,10 @@ updates:
       time: "08:00"
       timezone: America/Sao_Paulo
     open-pull-requests-limit: 5
+    assignees:
+      - centralmacatubaBOT
+      - desenvolvedor-ee
+      - desenvolvedoree-bot
     groups:
       vitepress-toolchain:
         patterns:
@@ -24,3 +28,7 @@ updates:
       time: "08:30"
       timezone: America/Sao_Paulo
     open-pull-requests-limit: 5
+    assignees:
+      - centralmacatubaBOT
+      - desenvolvedor-ee
+      - desenvolvedoree-bot
